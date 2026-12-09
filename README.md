@@ -1,5 +1,10 @@
 # Prehistorik 2 — a recovered, VM-less source port
 
+> [!IMPORTANT]
+> **This project has been superseded by [pre2_definitive](https://github.com/missingno7/pre2_definitive)**,
+> a native C++ port of Prehistorik 2. Development continues there; this repository is kept for reference
+> and is no longer actively developed.
+
 A faithful source port of the DOS game **Prehistorik 2**, reconstructed from the original `PRE2.EXE`
 one verified piece at a time. The result is clean, standalone Python that plays the whole game with
 **no emulator** — the custom `dos_re` real-mode VM is kept only as an *offline oracle* that proves the
